@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: Fraud-Detection-Demo
+  ai:
+    openai:
+      api-key: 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
+      embedding:
+        options:
+          model: text-embedding-3-small
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: create
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  datasource:
+    url: jdbc:postgresql://localhost:5433/fraud
+    username: postgres
+    password: admin123
+    driver-class-name: org.postgresql.Driver
+  servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 500MB
+
+server:
+  port: 4040
+
+jwt:
+  secret: replace_with_a_strong_secret_here_change_in_prod
+  expiration-ms: 3600000
+
+app:
+  cors:
+    allowed-origins: http://localhost:3000
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+        oauth2: DEBUG
