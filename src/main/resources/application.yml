@@ -3,7 +3,7 @@ spring:
     name: Fraud-Detection-Demo
   ai:
     openai:
-      api-key: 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
+      api-key: OPENAI_KEY
       embedding:
         options:
           model: text-embedding-3-small
